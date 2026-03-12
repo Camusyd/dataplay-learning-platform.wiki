@@ -1,6 +1,6 @@
 ### 📋 Documentación del Proyecto
 1. [[Página 1: Home|Home]]
-2. [[Página 2: Arquitectura del Sistema|Arquitectura-del-Sistema]]
+2. [[Página 2: Arquitectura del Sistema|Página 2: Arquitectura del Sistema]]
 3. [[Página 3: Diccionario de Datos|Diccionario-de-Datos]]
 4. [[Página 4: Manual de Usuario|Manual-de-Usuario]]
 5. [[Página 5: Hoja de Ruta y Escalabilidad|Hoja-de-Ruta-y-Escalabilidad]]
