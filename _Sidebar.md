@@ -8,7 +8,7 @@
 * [[Página 7: Casos de Uso|Página 7: Casos de Uso]]
 * [[Página 8: Experiencia de Usuario y Diseño|Página 8: Experiencia de Usuario y Diseño]]
 * [[Página 9: Gestión de Riesgos|Página 9: Gestión de Riesgos]]
-* [[Página 10: Conclusiones|Página 10: Conclusiones]]
+* [[Página 10: Conclusiones|Página final: Conclusiones]]
 
 ---
 **Infraestructura:**
