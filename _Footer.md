@@ -1,4 +1,9 @@
 ---
 > **Proyecto Académico:** Ingeniería de Sistemas
 > **Desarrollado por:** Juan Pablo Cañas y Kelly 
-> **Institución:** 2026 - DataPlay Analytics.
+> **2026 - DataPlay Analytics.
+
+🏀 [Volver al Índice](Home) | 📂 [Repositorio Principal](https://github.com/Camusyd/dataplay-learning-platform) | ✉️ Contacto: sydorange93@gmail.com  
+
+> ℹ️ Este proyecto es con fines educativos.  
+> Los datos provienen de la **API oficial de la NBA** y se utilizan únicamente con propósito académico.
