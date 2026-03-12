@@ -1,14 +1,14 @@
 ### 📋 Documentación del Proyecto
-* [[Página 1: Home|Home]]
-* [[Página 2: Arquitectura del Sistema|Arquitectura-del-Sistema]]
-* [[Página 3: Diccionario de Datos|Diccionario-de-Datos]]
-* [[Página 4: Matriz de Requerimientos|Matriz-de-Requerimientos]]
-* [[Página 5: Modelado de Casos de Uso|Modelado-de-Casos-de-Uso]]
-* [[Página 6: Diseño UI/UX|Diseño-UI-UX]]
-* [[Página 7: Análisis de Riesgos|Análisis-de-Riesgos]]
-* [[Página 8: Manual de Usuario|Manual-de-Usuario]]
-* [[Página 9: Mantenimiento y Futuro|Mantenimiento-y-Futuro]]
-* [[Página 10: Conclusiones|Cierre-del-Proyecto]]
+1. [[Página 1: Home|Home]]
+2. [[Página 2: Arquitectura del Sistema|Arquitectura-del-Sistema]]
+3. [[Página 3: Diccionario de Datos|Diccionario-de-Datos]]
+4. [[Página 4: Manual de Usuario|Manual-de-Usuario]]
+5. [[Página 5: Hoja de Ruta y Escalabilidad|Hoja-de-Ruta-y-Escalabilidad]]
+6. [[Página 6: Especificación de Requerimientos|Especificación-de-Requerimientos]]
+7. [[Página 7: Casos de Uso|Casos-de-Uso]]
+8. [[Página 8: Experiencia de Usuario y Diseño|Experiencia-de-Usuario-y-Diseño]]
+9. [[Página 9: Gestión de Riesgos|Gestión-de-Riesgos]]
+10. [[Página 10: Conclusiones|Conclusiones]]
 
 ---
 **Infraestructura:**
