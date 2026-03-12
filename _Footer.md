@@ -7,6 +7,3 @@
 
 > ℹ️ Este proyecto es con fines educativos.  
 > Los datos provienen de la **API oficial de la NBA** y se utilizan únicamente con propósito académico.
-
-
-[Enlace a tu GitHub Pages aquí(https://camusyd.github.io/dataplay-learning-platform/)]
